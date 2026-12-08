@@ -1,16 +1,13 @@
-## Hi there 👋
+# yo, i'm daglowi57 👋
 
-<!--
-**daglowi57/daglowi57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer building reliable APIs and distributed services. Go & Python. Based in Malaysia.
 
-Here are some ideas to get you started:
+- probably overthinking a database schema right now
+- learning PostgreSQL the slow way
+- happy to pair on open-source stuff
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daglowi57&layout=compact&langs_count=8&hide_border=true&theme=cobalt" alt="Top languages" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=daglowi57&hide_border=true&theme=react" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Redis-7aa2f7?style=for-the-badge&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/FastAPI-7aa2f7?style=for-the-badge&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-7aa2f7?style=for-the-badge&logoColor=white" alt="PostgreSQL" />
